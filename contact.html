@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="trastyle.css">
+    <title>contact page</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <ul>
+        <li>
+            <a href="Travel.html">
+                <span class="material-symbols-outlined">home</span>
+                Home
+            </a>
+        </li>
+        <li>
+            <a href="Destinations.html">
+                <span class="material-symbols-outlined">travel_explore</span>
+                Destinations
+            </a>
+        </li>
+        <li>
+            <a href="packages.html">
+                <span class="material-symbols-outlined">luggage</span>
+                Packages
+            </a>
+        </li>
+        <li>
+            <a href="Testimonials.html">
+                <span class="material-symbols-outlined">reviews</span>
+                 Testimonials
+            </a>
+        </li>
+        <li class="h" style="float:right" >
+            <a href="contact.html">
+                <span class="material-symbols-outlined">contacts</span>
+                Contact
+            </a>
+        </li>
+    </ul>
+    <div class="container">
+        <form id="booking">
+            <h1>Contact Us</h1>
+            <input type="text" id="un" placeholder="Your Name" required >
+            <input type="email" id="em" placeholder="Your Email" required >
+            <input type="tel" id="phone" name="phone" placeholder="Your mobile number" pattern="[0-9]{10}" required><br><br>
+            <select  id="destination" required>
+                <option value="">Select Destination</option>
+                <option>Dubai</option>
+                <option>Paris</option>
+                <option>Maldives</option>
+                <option>Singapore</option>
+                <option>Bali</option>
+                <option>Switzerland</option>
+                <option>Thailand</option>
+                <option>Tokyo</option>
+                <option>New York</option>
+                <option>Santorini</option>
+            </select>
+            <select  id="package" required>
+                <option value="">Select package</option>
+                <option>Basic</option>
+                <option>Standard</option>
+                <option>Premium</option>
+            </select>
+            <input type="datetime-local" required />
+            <textarea placeholder="Your Message"></textarea>
+            <input type="submit"  class="btn btn-success" value="book now" />
+        </form>
+        <script>
+            document.getElementById('booking').addEventListener('submit', function (e) {
+                if (!this.checkValidity()) {
+                    return;
+                }
+                e.preventDefault();
+                Swal.fire({
+                        title: 'Booked!',
+                        text: 'Thankyou,get ready for your dream tip!',
+                        icon: 'success',
+                        confirmButtonText: 'ok',
+                        confirmButtonColor: '#2ecc71'
+                });
+                
+            });
+            window.onload = function () {
+
+                let destination =
+                    localStorage.getItem("destination");
+
+                let packageName =
+                    localStorage.getItem("package");
+
+                document.getElementById("destination").value =
+                    destination;
+
+                document.getElementById("package").value =
+                    packageName;
+            }
+        </script>
+    </div>
+    <footer>
+        <p>&copy; 2026 Globetrotters Travel </p>
+    </footer>
+</body>
+</html>

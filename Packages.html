@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="trastyle.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <meta charset="UTF-8">
+    <title>Globetrotters Travel</title>
+</head>
+<body>
+    <ul class="nav">
+        <li>
+            <a href="Travel.html">
+                <span class="material-symbols-outlined">home</span>
+                Home
+            </a>
+        </li>
+        <li>
+            <a href="Destinations.html">
+                <span class="material-symbols-outlined">travel_explore</span>
+                Destinations
+            </a>
+        </li>
+        <li class="h">
+            <a href="Packages.html">
+                <span class="material-symbols-outlined">luggage</span>
+                Packages
+            </a>
+        </li>
+        <li>
+            <a href="Testimonials.html">
+                <span class="material-symbols-outlined">reviews</span>
+                Testimonials
+            </a>
+        </li>
+        <li style="float:right">
+            <a href="contact.html">
+                <span class="material-symbols-outlined">contacts</span>
+                Contact
+            </a>
+        </li>
+    </ul>
+    <main>
+        <h1 data-aos="zoom-in-down" data-aos-delay="100" style="text-align:center ;margin-bottom:10px;">Tour packages</h1>
+
+        <div class="card1" data-aos="fade-right">
+            <span class="material-symbols-outlined package-icon">
+                hotel
+            </span>
+
+            <h2><em>Basic Package</em></h2>
+            <h3>3 Days / 2 Nights</h3>
+
+            <ul class="pack">
+                <li><span class="material-symbols-outlined">check</span>3-Star Hotel</li>
+                <li><span class="material-symbols-outlined">check</span>Daily Breakfast</li>
+                <li><span class="material-symbols-outlined">check</span>Airport Pickup</li>
+                <li><span class="material-symbols-outlined">check</span>City Tour</li>
+            </ul>
+
+            <div class="price">₹15,000</div>
+
+            <button class="btn" onclick="selectPackage('Basic')">
+                Book Now
+            </button>
+        </div>
+
+        <div class="card2" data-aos="zoom-in">
+
+            <div class="badge">Most Popular</div>
+
+            <span class="material-symbols-outlined package-icon">
+                travel
+            </span>
+
+            <h2><em>Standard Package</em></h2>
+            <h3>5 Days / 4 Nights</h3>
+
+            <ul class="pack">
+                <li><span class="material-symbols-outlined">check</span>4-Star Hotel</li>
+                <li><span class="material-symbols-outlined">check</span>Breakfast & Dinner</li>
+                <li><span class="material-symbols-outlined">check</span>Airport Transfer</li>
+                <li><span class="material-symbols-outlined">check</span>Guided Tour</li>
+            </ul>
+
+            <div class="price">₹35,000</div>
+
+            <button class="btn" onclick="selectPackage('Standard')">
+                Book Now
+            </button>
+        </div>
+
+        <div class="card3" data-aos="fade-left">
+
+            <span class="material-symbols-outlined package-icon">
+                diamond
+            </span>
+
+            <h2><em>Premium Package</em></h2>
+            <h3>7 Days / 6 Nights</h3>
+
+            <ul class="pack">
+                <li><span class="material-symbols-outlined">check</span>5-Star Hotel</li>
+                <li><span class="material-symbols-outlined">check</span>Breakfast, Lunch & Dinner</li>
+                <li><span class="material-symbols-outlined">check</span>Private Guide</li>
+                <li><span class="material-symbols-outlined">check</span>Luxury Transport</li>
+            </ul>
+
+            <div class="price">₹75,000</div>
+
+            <button class="btn" onclick="selectPackage('Premium')">
+                Book Now
+            </button>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Globetrotters Travel </p>
+    </footer>
+    <script>
+        function selectPackage(packageName) {
+
+            localStorage.setItem("package", packageName);
+
+            window.location.href = "contact.html";
+        }
+    </script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1200,
+            once: true,
+            easing: "ease-in-out"
+        });
+    </script>
+</body>
+</html>

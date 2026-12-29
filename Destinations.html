@@ -1,0 +1,192 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="trastyle.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <meta charset="UTF-8">
+    <title>Globetrotters Travel</title>
+</head>
+<body>
+    <ul>
+        <li>
+            <a href="Travel.html">
+                <span class="material-symbols-outlined">home</span>
+                Home
+            </a>
+        </li>
+        <li class="h">
+            <a href="Destinations.html">
+                <span class="material-symbols-outlined">travel_explore</span>
+                Destinations
+            </a>
+        </li>
+        <li>
+            <a href="Packages.html">
+                <span class="material-symbols-outlined">luggage</span>
+                Packages
+            </a>
+        </li>
+        <li>
+            <a href="Testimonials.html">
+                <span class="material-symbols-outlined">reviews</span>
+                Testimonials
+            </a>
+        </li>
+        <li style="float:right">
+            <a href="contact.html">
+                <span class="material-symbols-outlined">contacts</span>
+                Contact
+            </a>
+        </li>
+    </ul>
+    <main>
+        <h1 class="destination-title animate__animated animate__rollIn ">
+            Explore Destinations🌍
+        </h1>
+        <p style="text-align:center;
+          font-size:20px;
+          color:#666;
+          margin-bottom:30px;"
+           data-aos="fade-up">
+            Discover amazing places around the world and create unforgettable memories ✈️
+        </p>
+        <div class="destination-container">
+            <div class="card" data-aos="flip-left" data-aos-delay="100">
+                <img src="dubai.jpg" width="200px" height="200px" />
+                <h2><em>Dubai</em></h2>
+                <p>Discover modern skyscrapers, desert safaris, luxury shopping, and exciting nightlife.</p>
+                <div class="pri">
+                    ₹35,000
+                    <span>Starting From</span>
+                </div>
+                <button class="btn" onclick="selectDestination('Dubai')">book now</button>
+            </div>
+
+            <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                <img src="paris.jpg" width="200px" height="200px" />
+                <h2><em>Paris</em></h2>
+                <p>Experience the Eiffel Tower, world-famous museums, and romantic city streets.</p>
+                <div class="pri">
+                    ₹35,000
+                    <span>Starting From</span>
+                </div>
+                <button class="btn" onclick="selectDestination('Paris')">book now</button>
+            </div>
+
+            <div class="card" data-aos="flip-right" data-aos-delay="300">
+                <img src="Maldives.jpg" width="200px" height="180px" />
+                <h2><em>Maldives</em></h2>
+                <p>Crystal-clear waters, luxury resorts, and beautiful beaches perfect for relaxation and honeymoon trips.</p>
+                <div class="pri">
+                    ₹35,000
+                    <span>Starting From</span>
+                </div>
+                <button class="btn" onclick="selectDestination('Maldives')">book now</button>
+            </div>
+
+            <div class="card" data-aos="fade-up-right" data-aos-delay="400">
+                <img src="Singapore.jpg" width="200px" height="200px" />
+                <h2><em>Singapore</em></h2>
+                <p>A clean and vibrant city with amazing attractions, gardens, and family-friendly entertainment.</p>
+                <div class="pri">
+                    ₹35,000
+                    <span>Starting From</span>
+                </div>
+                <button class="btn" onclick="selectDestination('Singapore')">book now</button>
+            </div>
+
+            <div class="card" data-aos="zoom-in-up" data-aos-delay="500">
+                <img src="Bali.jpg" width="200px" height="200px" />
+                <h2><em>Bali</em></h2>
+                <p>Enjoy tropical beaches, cultural temples, and breathtaking landscapes.</p>
+                <div class="pri">
+                    ₹35,000
+                    <span>Starting From</span>
+                </div>
+                <button class="btn" onclick="selectDestination('Bali')">book now</button>
+            </div>
+          
+            <div class="card" data-aos="fade-up-right" data-aos-delay="600">
+                <img src="Switzerland.jpg" width="200px" height="180px" />
+                <h2><em>Switzerland</em></h2>
+                <p>Discover snow-capped mountains, scenic train journeys, charming villages, and breathtaking Alpine views.</p>
+                <div class="pri">
+                    ₹95,000
+                    <span>Starting From</span>
+                </div>
+                <button class="btn" onclick="selectDestination('Switzerland')">book now</button>
+            </div>
+
+        
+            <div class="card" data-aos="slide-right" data-aos-delay="700">
+                <img src="Thailand.jpg" width="200px" height="180px" />
+                <h2><em>Thailand</em></h2>
+                <p>Enjoy vibrant nightlife, tropical islands, beautiful beaches, and delicious street food experiences.</p>
+                <div class="pri">
+                    ₹30,000
+                    <span>Starting From</span>
+                </div>
+                <button class="btn" onclick="selectDestination('Thailand')">book now</button>
+            </div>
+
+            
+            <div class="card" data-aos="fade-in" data-aos-delay="800">
+                <img src="Tokyo.jpg" width="200px" height="180px" />
+                <h2><em>Tokyo</em></h2>
+                <p>Experience futuristic technology, ancient temples, world-famous cuisine, and vibrant city life.</p>
+                <div class="pri">
+                    ₹85,000
+                    <span>Starting From</span>
+                </div>
+                <button class="btn" onclick="selectDestination('Tokyo')">book now</button>
+            </div>
+
+            
+            <div class="card" data-aos="slide-left" data-aos-delay="900">
+                <img src="ny.jpg" width="200px" height="180px" />
+                <h2><em>New York</em></h2>
+                <p>Explore iconic landmarks, Broadway shows, skyscrapers, museums, and the city's energetic atmosphere.</p>
+                <div class="pri">
+                    ₹1,10,000
+                    <span>Starting From</span>
+                </div>
+                <button class="btn" onclick="selectDestination('New York')">book now</button>
+            </div>
+
+            
+            <div class="card" data-aos="zoom-in-down" data-aos-delay="1000">
+                <img src="Santorini.jpg" width="200px" height="180px" />
+                <h2><em>Santorini</em></h2>
+                <p>Admire stunning sunsets, whitewashed buildings, blue-domed churches, and beautiful sea views.</p>
+                <div class="pri">
+                    ₹90,000
+                    <span>Starting From</span>
+                </div>
+                <button class="btn" onclick="selectDestination('Santorini')">book now</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Globetrotters Travel </p>
+    </footer>
+    <script>
+        function selectDestination(destination) {
+
+            localStorage.setItem("destination", destination);
+
+            window.location.href = "Packages.html";
+        }
+    </script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1200,
+            once: true,
+            easing: "ease-in-out"
+        });
+    </script>
+</body >
+</html >
